@@ -28,6 +28,22 @@ export const projects = [
     href: "https://erickrouss.github.io/2007-YouTube-Player-HTML5/",
     source: "https://github.com/EricKrouss/2007-YouTube-Player-HTML5",
   },
+  {
+    name: "OpenPDN",
+    type: "RUST",
+    icon: "note",
+    description:
+      "A cross-platform image editor that opens and saves layered Paint.NET files.",
+    href: "https://github.com/EricKrouss/OpenPDN",
+  },
+  {
+    name: "Arch DEB",
+    type: "RUST",
+    icon: "gear",
+    description:
+      "A GTK app for installing, updating and removing .deb packages on Arch Linux.",
+    href: "https://github.com/EricKrouss/arch-deb",
+  },
 ];
 export const links = [
   {
